@@ -65,4 +65,6 @@ module.exports = {
   salvarLogin,
   verificarLogin
 }
+const teste = 'lalalalaal'
+console.log(teste)
 
